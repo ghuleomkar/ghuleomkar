@@ -1,5 +1,6 @@
 # 💫 Hi 👋, I'm Omkar Ghule
-**A passionate Full Stack Developer from India.**
+**Full Stack Developer | MERN Stack | Java & DSA
+Building web applications and improving problem-solving skills through DSA.**
 
 Email Me 👉 ✉️ **ghuleomkar515@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
